@@ -1,0 +1,202 @@
+[
+  {
+    "question": "Who developed the C programming language?",
+    "A": "Dennis Ritchie",
+    "B": "Bjarne Stroustrup",
+    "C": "James Gosling",
+    "D": "Guido van Rossum",
+    "answer": "A"
+  },
+  {
+    "question": "Which header file contains printf() in C?",
+    "A": "string.h",
+    "B": "math.h",
+    "C": "stdio.h",
+    "D": "stdlib.h",
+    "answer": "C"
+  },
+  {
+    "question": "Who developed C++?",
+    "A": "Dennis Ritchie",
+    "B": "Bjarne Stroustrup",
+    "C": "James Gosling",
+    "D": "Ken Thompson",
+    "answer": "B"
+  },
+  {
+    "question": "Which symbol is used for inheritance in C++?",
+    "A": ":",
+    "B": "::",
+    "C": "#",
+    "D": "->",
+    "answer": "A"
+  },
+  {
+    "question": "Who developed Java?",
+    "A": "Guido van Rossum",
+    "B": "Bjarne Stroustrup",
+    "C": "James Gosling",
+    "D": "Dennis Ritchie",
+    "answer": "C"
+  },
+  {
+    "question": "Which keyword is used to create an object in Java?",
+    "A": "create",
+    "B": "new",
+    "C": "object",
+    "D": "class",
+    "answer": "B"
+  },
+  {
+    "question": "Who developed Python?",
+    "A": "James Gosling",
+    "B": "Dennis Ritchie",
+    "C": "Guido van Rossum",
+    "D": "Bjarne Stroustrup",
+    "answer": "C"
+  },
+  {
+    "question": "Which symbol is used for comments in Python?",
+    "A": "//",
+    "B": "/* */",
+    "C": "#",
+    "D": "--",
+    "answer": "C"
+  },
+  {
+    "question": "Which data structure follows FIFO?",
+    "A": "Stack",
+    "B": "Queue",
+    "C": "Tree",
+    "D": "Graph",
+    "answer": "B"
+  },
+  {
+    "question": "Which data structure follows LIFO?",
+    "A": "Queue",
+    "B": "Tree",
+    "C": "Stack",
+    "D": "Graph",
+    "answer": "C"
+  },
+  {
+    "question": "Which traversal visits Root, Left, Right?",
+    "A": "Inorder",
+    "B": "Postorder",
+    "C": "Level Order",
+    "D": "Preorder",
+    "answer": "D"
+  },
+  {
+    "question": "Which scheduling algorithm uses time slices?",
+    "A": "FCFS",
+    "B": "Round Robin",
+    "C": "Priority",
+    "D": "SJF",
+    "answer": "B"
+  },
+  {
+    "question": "Which operating system is open source?",
+    "A": "Windows",
+    "B": "macOS",
+    "C": "Linux",
+    "D": "DOS",
+    "answer": "C"
+  },
+  {
+    "question": "Which key uniquely identifies a record in DBMS?",
+    "A": "Foreign Key",
+    "B": "Candidate Key",
+    "C": "Primary Key",
+    "D": "Composite Key",
+    "answer": "C"
+  },
+  {
+    "question": "Which SQL command is used to retrieve data?",
+    "A": "INSERT",
+    "B": "UPDATE",
+    "C": "SELECT",
+    "D": "DELETE",
+    "answer": "C"
+  },
+  {
+    "question": "What does DBMS stand for?",
+    "A": "Database Management System",
+    "B": "Data Backup Management System",
+    "C": "Digital Base Management System",
+    "D": "Database Memory System",
+    "answer": "A"
+  },
+  {
+    "question": "Which protocol is used for web browsing?",
+    "A": "FTP",
+    "B": "SMTP",
+    "C": "HTTP",
+    "D": "TCP",
+    "answer": "C"
+  },
+  {
+    "question": "What does IP stand for?",
+    "A": "Internet Protocol",
+    "B": "Internal Program",
+    "C": "Internet Process",
+    "D": "Internal Protocol",
+    "answer": "A"
+  },
+  {
+    "question": "Which layer of the OSI model handles routing?",
+    "A": "Transport",
+    "B": "Network",
+    "C": "Session",
+    "D": "Data Link",
+    "answer": "B"
+  },
+  {
+    "question": "Which sorting algorithm has average complexity O(n log n)?",
+    "A": "Bubble Sort",
+    "B": "Selection Sort",
+    "C": "Merge Sort",
+    "D": "Insertion Sort",
+    "answer": "C"
+  },
+  {
+    "question": "Which keyword is used to define a function in Python?",
+    "A": "function",
+    "B": "fun",
+    "C": "define",
+    "D": "def",
+    "answer": "D"
+  },
+  {
+    "question": "Which Java collection stores unique elements?",
+    "A": "ArrayList",
+    "B": "LinkedList",
+    "C": "HashSet",
+    "D": "Vector",
+    "answer": "C"
+  },
+  {
+    "question": "Which operator is used for pointer access in C?",
+    "A": ".",
+    "B": "::",
+    "C": "->",
+    "D": "#",
+    "answer": "C"
+  },
+  {
+    "question": "What is the default value of int in Java?",
+    "A": "0",
+    "B": "1",
+    "C": "null",
+    "D": "-1",
+    "answer": "A"
+  },
+  {
+    "question": "Which SQL clause is used to filter records?",
+    "A": "ORDER BY",
+    "B": "GROUP BY",
+    "C": "WHERE",
+    "D": "HAVING",
+    "answer": "C"
+  }
+]

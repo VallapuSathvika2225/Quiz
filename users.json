@@ -1,0 +1,10 @@
+{
+    "satthvika": {
+        "password": "123",
+        "role": "student"
+    },
+    "sath": {
+        "password": "123",
+        "role": "student"
+    }
+}
